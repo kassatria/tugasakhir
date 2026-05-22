@@ -1,0 +1,509 @@
+/* =========================
+   IMPORT FONTS
+========================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;500;600&display=swap');
+
+/* =========================
+   ROOT COLORS
+========================= */
+
+:root{
+  --dark-red:#5b000f;
+  --main-red:#9b001c;
+  --bright-red:#ff1f57;
+  --black:#0d0d0d;
+  --soft-black:#161616;
+  --white:#f5f5f5;
+  --gray:#cbd5e1;
+}
+
+/* =========================
+   SCALE WEBSITE
+========================= */
+
+html{
+  font-size:80%;
+}
+
+/* =========================
+   GLOBAL
+========================= */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  background:
+    linear-gradient(
+      135deg,
+      #140000,
+      #220006,
+      #080808
+    );
+
+  color:var(--white);
+
+  overflow-x:hidden;
+}
+
+/* =========================
+   TYPOGRAPHY
+========================= */
+
+h1,h2,h3,
+.section-title,
+button,
+.button,
+.buttons,
+.buttonss{
+  font-family:'Bebas Neue',sans-serif;
+  letter-spacing:2px;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+header{
+  background:
+    linear-gradient(
+      135deg,
+      #7a0017,
+      #c4002f
+    );
+
+  color:white;
+
+  text-align:center;
+
+  padding:4rem 1.5rem;
+
+  border-bottom:4px solid var(--bright-red);
+
+  box-shadow:
+    0 10px 30px rgba(255,0,70,0.25);
+}
+
+header h1{
+  font-size:4rem;
+
+  margin-bottom:1rem;
+
+  text-shadow:
+    3px 3px 0 #000;
+}
+
+header p{
+  font-size:1.2rem;
+
+  color:#ffe5ec;
+}
+
+/* =========================
+   PROFILE SECTION
+========================= */
+
+.profile-section{
+  display:flex;
+
+  justify-content:center;
+
+  padding:4rem 1.5rem;
+}
+
+.profile-card{
+  background:var(--soft-black);
+
+  width:33rem;
+
+  border-radius:0.7rem;
+
+  padding:3rem;
+
+  text-align:center;
+
+  border:2px solid rgba(255,255,255,0.08);
+
+  box-shadow:
+    0 0 25px rgba(255,0,70,0.15);
+
+  position:relative;
+
+  transition:0.35s ease;
+}
+
+.profile-card::before{
+  content:"";
+
+  position:absolute;
+
+  top:0;
+  left:0;
+
+  width:100%;
+  height:4px;
+
+  background:var(--bright-red);
+}
+
+.profile-card:hover{
+  transform:
+    translateY(-8px)
+    rotate(-1deg);
+
+  box-shadow:
+    0 0 40px rgba(255,0,70,0.3);
+}
+
+.profile-card img{
+  width:14rem;
+  height:14rem;
+
+  border-radius:50%;
+
+  object-fit:cover;
+
+  border:4px solid var(--bright-red);
+
+  margin-bottom:1.5rem;
+
+  box-shadow:
+    0 0 25px rgba(255,0,70,0.35);
+}
+
+.profile-card h2{
+  font-size:3.2rem;
+
+  margin-bottom:0.5rem;
+
+  text-shadow:
+    2px 2px 0 #000;
+}
+
+.subtitle{
+  color:#fca5a5;
+
+  margin-bottom:2rem;
+
+  font-size:1.1rem;
+}
+
+.info{
+  text-align:left;
+}
+
+.info p{
+  margin-bottom:1rem;
+
+  font-size:1.3rem;
+
+  color:#e2e8f0;
+}
+
+/* =========================
+   CONTAINER
+========================= */
+
+.container{
+  width:85%;
+
+  margin:auto;
+
+  padding:4rem 0;
+}
+
+/* =========================
+   SECTION TITLES
+========================= */
+
+.section-title{
+  color:var(--bright-red);
+
+  font-size:3.7rem;
+
+  margin-bottom:2rem;
+
+  text-transform:uppercase;
+
+  text-shadow:
+    3px 3px 0 #000;
+}
+
+/* =========================
+   ABOUT
+========================= */
+
+.about-text{
+  font-size:1.5rem;
+
+  line-height:2;
+
+  color:#e2e8f0;
+}
+
+/* =========================
+   TABLE
+========================= */
+
+.table-box{
+  overflow:hidden;
+
+  border-radius:0.7rem;
+
+  border:2px solid rgba(255,255,255,0.08);
+
+  box-shadow:
+    0 0 25px rgba(255,0,70,0.1);
+}
+
+table{
+  width:100%;
+
+  border-collapse:collapse;
+
+  background:#121212;
+}
+
+thead{
+  background:
+    linear-gradient(
+      135deg,
+      #9b001c,
+      #d10034
+    );
+
+  color:white;
+}
+
+th, td{
+  padding:1.7rem;
+
+  text-align:center;
+
+  font-size:1.3rem;
+}
+
+tbody tr{
+  border-bottom:1px solid rgba(255,255,255,0.08);
+}
+
+tbody tr:hover{
+  background:rgba(255,0,70,0.08);
+}
+
+/* =========================
+   PROJECT GRID
+========================= */
+
+.project-grid{
+  display:grid;
+
+  grid-template-columns:
+    repeat(auto-fit,minmax(24rem,1fr));
+
+  gap:2.3rem;
+}
+
+/* =========================
+   PROJECT CARD
+========================= */
+
+.project-card{
+  background:var(--soft-black);
+
+  padding:2.8rem;
+
+  border-radius:0.7rem;
+
+  border:2px solid rgba(255,255,255,0.08);
+
+  box-shadow:
+    0 0 25px rgba(255,0,70,0.12);
+
+  position:relative;
+
+  transition:all 0.35s ease;
+}
+
+.project-card::before{
+  content:"";
+
+  position:absolute;
+
+  top:0;
+  left:0;
+
+  width:100%;
+  height:4px;
+
+  background:var(--bright-red);
+}
+
+.project-card:hover{
+  transform:
+    translateY(-10px)
+    rotate(-1deg)
+    scale(1.02);
+
+  box-shadow:
+    0 0 40px rgba(255,0,70,0.35);
+}
+
+.project-card h3{
+  font-size:2.7rem;
+
+  margin-bottom:1rem;
+
+  color:var(--bright-red);
+
+  text-shadow:
+    2px 2px 0 #000;
+}
+
+.project-card p{
+  margin-bottom:2rem;
+
+  font-size:1.3rem;
+
+  color:#dbe4ee;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.project-card button,
+.button,
+.buttons,
+.buttonss{
+
+  background:
+    linear-gradient(
+      135deg,
+      #d10034,
+      #7a0017
+    );
+
+  color:white;
+
+  border:2px solid #ff4b6e;
+
+  padding:1rem 2rem;
+
+  border-radius:0.4rem;
+
+  cursor:pointer;
+
+  font-size:1.3rem;
+
+  text-decoration:none;
+
+  display:inline-block;
+
+  text-transform:uppercase;
+
+  letter-spacing:2px;
+
+  box-shadow:
+    0 5px 15px rgba(255,0,70,0.25);
+
+  transition:all 0.3s ease;
+}
+
+/* CENTER BUTTON CLASS */
+
+.buttons,
+.buttonss{
+  display:flex;
+
+  justify-content:center;
+}
+
+/* WHITE VARIANT */
+
+.buttonss{
+  background:white;
+
+  color:var(--main-red);
+}
+
+/* BUTTON HOVER */
+
+.project-card button:hover,
+.button:hover,
+.buttons:hover,
+.buttonss:hover{
+
+  background:
+    linear-gradient(
+      135deg,
+      #ff1f57,
+      #95001f
+    );
+
+  transform:
+    translateY(-5px)
+    skewX(-3deg)
+    scale(1.03);
+
+  box-shadow:
+    0 10px 25px rgba(255,0,70,0.45);
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+  background:
+    linear-gradient(
+      135deg,
+      #4a000d,
+      #8b001f
+    );
+
+  color:white;
+
+  text-align:center;
+
+  padding:2rem;
+
+  margin-top:4rem;
+
+  font-size:1.2rem;
+
+  border-top:4px solid var(--bright-red);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:768px){
+
+  html{
+    font-size:70%;
+  }
+
+  header h1{
+    font-size:3rem;
+  }
+
+  .profile-card{
+    width:100%;
+  }
+
+  .profile-card h2{
+    font-size:2.5rem;
+  }
+
+  .section-title{
+    font-size:2.8rem;
+  }
+
+}
